@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Wireless Headphones",
+      "price": 120,
+      "category": "electronics",
+      "image": "/images/headphones.jpg"
+    },
+    {
+      "id": 2,
+      "title": "T-Shirt",
+      "price": 35,
+      "category": "clothing",
+      "image": "/images/tshirt.jpg"
+    },
+    {
+      "id": 3,
+      "title": "React Handbook",
+      "price": 50,
+      "category": "books",
+      "image": "/images/book.jpeg"
+    }
+  ]
+}
